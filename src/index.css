@@ -1,0 +1,85 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* index page  */
+/* hero section */
+.hero {
+  background:rgba(0, 0, 0, 0.5) url('/images/indexhero3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* AddPosting page start  */
+.add-post {
+  background:rgba(0, 0, 0, 0.7) url('/images/addpost1.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* our-companies page  */
+.hero-section h1 {
+  color: white;
+}
+
+.hero-section .form-select {
+  height: 48px;
+}
+
+.hero-section button {
+  height: 48px;
+}
+
+/* Blog page  */
+.blog-hero {
+  background:rgba(0, 0, 0, 0.5) url('/images/indexhero2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+ height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* visaCategories page  */
+.btn-custom {
+  background-color: #3D3E82;
+  color: white;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: #2a2b58;
+}
+
+.btn-custom-outline {
+  background-color: transparent;
+  color: #3D3E82;
+  border: 2px solid #3D3E82;
+}
+
+.btn-custom-outline:hover {
+  background-color: #3D3E82;
+  color: white;
+}
+
+
+
+

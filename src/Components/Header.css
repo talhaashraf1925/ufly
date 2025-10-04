@@ -1,0 +1,68 @@
+/* Gradient background for modal overlay */
+.auth-modal .modal-content {
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Purple color */
+.text-purple {
+  color: #7a3fff;
+}
+
+/* Login button style */
+.login-btn {
+  background-color: #2d6cf6 !important;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background-color: #1d56d6 !important;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 0.75em;
+}
+
+.divider:not(:empty)::after {
+  margin-left: 0.75em;
+}
+
+/* Social icons */
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+
+.fb {
+  color: #3b5998;
+}
+
+.github {
+  color: #000;
+}
+
+
